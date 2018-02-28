@@ -2,10 +2,10 @@ Welcome to the best-practices wiki, the UXCabin best practices guide for doing l
 
 
 # Version control
-A more detailed guide for Abstract practice can be found [here](version-control).
+A more detailed guide for version control practice can be found [here](version-control).
 
 # Design
-A more detailed guide for Sketch practice can be found [here](design).  
+A more detailed guide for design practice can be found [here](design).  
 
 # Front-end
 A more detailed guide for front-end development practice can be found [here](front-end-development).  
