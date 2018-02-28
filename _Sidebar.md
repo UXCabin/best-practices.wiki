@@ -1,5 +1,5 @@
 # Navigation
-* ### [Index](wiki)
+* ### [Index](index)
 * ### [Version Control](version-control)
 * ### [Design](design)
 * ### [Front-end development](front-end-development)
