@@ -1,7 +1,7 @@
 # Home
-* [Link 1](link)
-* [Link 1](link)
-* [Link 1](link)
-* [Link 1](link)
-
-#Home
+* ### [Version Control](version-control)
+* ### [Design](design)
+* ### [Front-end development](front-end-development)
+* ### [Time tracking](time-tracking)
+* ### [Communication](communication)
+* ### [Kanban](kanban)
